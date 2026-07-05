@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Little Surprise for You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&family=Nanum+Pen+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loading-overlay" id="loading-overlay">
+      <div class="loading-card">
+        <div class="loading-heart">♡</div>
+        <p>Preparing your little letter…</p>
+      </div>
+    </div>
+
+    <div id="sparkles-layer" class="sparkles-layer"></div>
+    <div id="hearts-layer" class="hearts-layer"></div>
+
+    <div class="page-shell">
+      <header class="topbar">
+        <button id="theme-toggle" class="icon-button" aria-label="Toggle dark mode">🌙</button>
+        <button id="music-toggle" class="icon-button" aria-label="Play or pause music">♫</button>
+      </header>
+
+      <main class="scene" id="scene">
+        <section class="landing-screen" id="landing-screen">
+          <div class="headline">
+            <p>A little surprise waiting for you</p>
+            <span>❤️</span>
+          </div>
+
+          <div class="envelope-stage">
+            <div class="envelope-wrapper" id="envelope-wrapper">
+              <div class="envelope-shadow"></div>
+              <div class="envelope" id="envelope">
+                <div class="back"></div>
+                <div class="flap"></div>
+                <div class="front"></div>
+                <div class="paper" id="paper">
+                  <div class="paper-inner">
+                    <p>To My Favorite Person,</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button id="open-letter-btn" class="primary-button">Open the Letter</button>
+          </div>
+        </section>
+
+        <section class="letter-section" id="letter-section" aria-label="Letter content">
+          <div class="letter-card">
+            <div class="letter-inner">
+              <p id="typing-line" class="typing-line"></p>
+              <p class="letter-paragraph reveal">My <span class="highlight-name">Chulbul</span>, I wanted to give you something soft and beautiful today because you deserve to feel cherished in every possible way.</p>
+              <p class="letter-paragraph reveal">Kabhi kabhi sochti hoon keh zindagi kitni ajeeb hoti hai. Log milte hain, kuch waqt keh liye sath chalte hain, aur phir apni apni raahon mein busy ho jaate hain.</p>
+              <p class="letter-paragraph reveal">Lekin kuch log aese hote hain jo waqt keh sath door zaroor ho jaate hain, magar dil sey kabhi door nahi hote. And you are one of them. School keh din shaid humari zindagi keh sabse simple din thy. </p>
+              <p class="letter-paragraph reveal">Tab na future ki tension thi aur na hi itni responsibilities. Bas hansi thi, choti choti baatein thi, aur woh yaadein jo aj bhi yaad ati hain to chehre per muskurahat aa jati hai. Mujhe khushi hai keh un yaadon mein tum bhi ho.</p>
+              <p class="letter-paragraph reveal">Life ny hum dono ko kaafi badla hoga. Hum pehle jaise nahi rahy honge,humari priorities bhi badal gai hoon gi. Shayad hum pehle jitni baat bhi na kar paate hoon, lekin ik cheez kabhi nahi badli meri nazar mein tumhari value.</p>
+              <p class="letter-paragraph reveal">Mein bas itna chahti hoon keh zindagi tumhare saath hamesha meherban rahy. Tum jis cheez keh liye mehnat karo, usmein kamyad ho. Aur jab bhi kabhi life mushkil lagy, to yaad rakhna keh duniya mein ik dost aisi bhi hai jo hamesha tumhari khushi keh liye dua karti rahegi.</p>
+              <p class="letter-paragraph reveal">Take care of yourself, Stay kind, Stay happy, and never lose the beautiful person you are. You are loved beyond measure.</p>
+              <p class="letter-paragraph reveal">I hope this little letter reminds you how deeply you are loved, how much you matter, and how special your heart truly is.</p>
+
+              <div class="signature reveal">
+                <p>With love,</p>
+                <span>Your Bulbul</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="letter-actions">
+            <button id="read-again-btn" class="secondary-button">Read Again</button>
+          </div>
+
+          <div class="quote-block reveal">
+            <p>“If you're a bird, I'm a bird brother”</p>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <audio id="bg-music" preload="auto" loop></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
